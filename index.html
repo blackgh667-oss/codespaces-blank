@@ -1,0 +1,7 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+  const saved = localStorage.getItem("lang");
+  const lang = saved || (navigator.language.startsWith("ar") ? "ar" : "en");
+  location.replace(lang + "/");
+</script>

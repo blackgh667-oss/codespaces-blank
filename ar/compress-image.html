@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تصغير حجم الصور مجانا</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>تصغير حجم الصور</h1>
+    <a href="../en/compress-image.html">English</a>
+  </header>
+  <main>
+    <p>اختار صورة، والأداة تصغّر حجمها في متصفحك. الصورة ما تتبعثش لأي سيرفر.</p>
+    <input type="file" id="file" accept="image/*">
+    <p>الجودة: <span id="qv">70</span>%</p>
+    <input type="range" id="quality" min="10" max="95" value="70">
+    <p id="info"></p>
+    <img id="preview" alt="">
+    <p><a id="download" download="compressed.jpg" hidden>تحميل الصورة</a></p>
+    <p><a href="index.html">← الرئيسية</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/compress.js"></script>
+</body>
+</html>

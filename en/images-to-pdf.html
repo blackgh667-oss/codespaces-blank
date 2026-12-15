@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Images to PDF</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Images to PDF</h1>
+    <a href="../ar/images-to-pdf.html">العربية</a>
+  </header>
+  <main>
+    <p>Choose one or more images. Each becomes a page in a single PDF. Everything happens in your browser.</p>
+    <input type="file" id="files" accept="image/*" multiple>
+    <p><button id="make">Make PDF</button></p>
+    <p id="msg"></p>
+    <p><a href="index.html">← Home</a></p>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/topdf.js"></script>
+</body>
+</html>

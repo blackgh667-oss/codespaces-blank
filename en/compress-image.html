@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Image Compressor</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Image Compressor</h1>
+    <a href="../ar/compress-image.html">العربية</a>
+  </header>
+  <main>
+    <p>Pick an image and it gets smaller right in your browser. It never leaves your device.</p>
+    <input type="file" id="file" accept="image/*">
+    <p>Quality: <span id="qv">70</span>%</p>
+    <input type="range" id="quality" min="10" max="95" value="70">
+    <p id="info"></p>
+    <img id="preview" alt="">
+    <p><a id="download" download="compressed.jpg" hidden>Download image</a></p>
+    <p><a href="index.html">← Home</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/compress.js"></script>
+</body>
+</html>
