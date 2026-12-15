@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مولّد QR Code مجانا</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>مولّد QR Code</h1>
+    <a href="../en/qr-code.html">English</a>
+  </header>
+  <main>
+    <p>اكتب رابط أو نص، واضغط الزر، ويطلع لك رمز QR تنجم تحمّلو. كل شي يتم في متصفحك.</p>
+    <input type="text" id="text" placeholder="https://example.com" style="width:100%;padding:8px;box-sizing:border-box">
+    <p><button id="make">اعمل QR Code</button></p>
+    <p id="msg"></p>
+    <div id="qr"></div>
+    <p><a id="download" download="qr-code.png" hidden>تحميل الصورة</a></p>
+    <p><a href="index.html">← الرئيسية</a></p>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/qr.js"></script>
+</body>
+</html>
