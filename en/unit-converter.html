@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Unit Converter</title>
+  <meta name="description" content="Convert between units of length, weight, volume and temperature instantly. Free, no sign-up.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Unit Converter</h1>
+    <a href="../ar/unit-converter.html">العربية</a>
+  </header>
+  <main>
+    <p>Choose the category, the value and the two units, and the result appears instantly.</p>
+    <p><label>Category<br><select id="cat" style="width:100%"></select></label></p>
+    <p><label>Value<br><input type="number" id="val" step="any" value="1" style="width:100%"></label></p>
+    <p><label>From<br><select id="from" style="width:100%"></select></label></p>
+    <p><button id="swap" type="button">⇅</button></p>
+    <p><label>To<br><select id="to" style="width:100%"></select></label></p>
+    <p id="result" style="font-size:1.2rem"></p>
+    <p><a href="index.html">← Home</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/units.js"></script>
+</body>
+</html>
