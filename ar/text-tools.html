@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أدوات النصوص: إزالة التشكيل وتغيير حالة الأحرف</title>
+  <meta name="description" content="أدوات نصوص مجانية: إزالة التشكيل من النص العربي، تحويل الأحرف الإنجليزية إلى كبيرة أو صغيرة، وإزالة الفراغات الزائدة.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>أدوات النصوص</h1>
+    <a href="../en/text-tools.html">English</a>
+  </header>
+  <main>
+    <p>الصق نصك، واضغط على العملية المطلوبة. النتيجة تظهر في نفس الخانة.</p>
+    <textarea id="text" rows="10" style="width:100%"></textarea>
+    <p style="display:flex;flex-wrap:wrap;gap:8px">
+      <button data-op="tashkeel">إزالة التشكيل</button>
+      <button data-op="spaces">إزالة الفراغات الزائدة</button>
+      <button data-op="upper">أحرف كبيرة (A)</button>
+      <button data-op="lower">أحرف صغيرة (a)</button>
+      <button data-op="title">أول حرف كبير</button>
+      <button id="copy">نسخ</button>
+    </p>
+    <p><a href="index.html">← الرئيسية</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/texttools.js"></script>
+</body>
+</html>

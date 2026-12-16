@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Image Format Converter JPG PNG WEBP</title>
+  <meta name="description" content="Convert images between JPG, PNG and WEBP for free in your browser. No upload and no sign-up.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Image Format Converter</h1>
+    <a href="../ar/image-converter.html">العربية</a>
+  </header>
+  <main>
+    <p>Choose an image and the output format, then download the result. Everything happens in your browser.</p>
+    <input type="file" id="file" accept="image/*">
+    <p><label>Format<br>
+      <select id="fmt">
+        <option value="image/jpeg">JPG</option>
+        <option value="image/png">PNG</option>
+        <option value="image/webp">WEBP</option>
+      </select>
+    </label></p>
+    <p>Quality (JPG and WEBP): <span id="qv">90</span>%</p>
+    <input type="range" id="quality" min="10" max="100" value="90">
+    <p id="info"></p>
+    <img id="preview" alt="">
+    <p><a id="download" download="converted" hidden>Download image</a></p>
+    <p><a href="index.html">← Home</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/imgconv.js"></script>
+</body>
+</html>

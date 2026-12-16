@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Hijri Gregorian Date Converter</title>
+  <meta name="description" content="Convert dates from Gregorian to Hijri and from Hijri to Gregorian instantly. Free, no sign-up.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Date Converter</h1>
+    <a href="../ar/date-converter.html">العربية</a>
+  </header>
+  <main>
+    <h2>Gregorian to Hijri</h2>
+    <p><input type="date" id="g-date"></p>
+    <p><button id="g-go">Convert</button></p>
+    <p id="g-out" style="font-size:1.2rem"></p>
+
+    <h2>Hijri to Gregorian</h2>
+    <p>
+      <input type="number" id="h-year" placeholder="Year" style="width:110px">
+      <input type="number" id="h-month" placeholder="Month" style="width:110px">
+      <input type="number" id="h-day" placeholder="Day" style="width:110px">
+    </p>
+    <p><button id="h-go">Convert</button></p>
+    <p id="h-out" style="font-size:1.2rem"></p>
+
+    <p><a href="index.html">← Home</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/dates.js"></script>
+</body>
+</html>

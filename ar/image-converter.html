@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>محوّل صيغ الصور JPG PNG WEBP مجانا</title>
+  <meta name="description" content="حوّل الصور بين صيغ JPG وPNG وWEBP مجانا داخل متصفحك. بدون رفع الصور وبدون تسجيل.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>محوّل صيغ الصور</h1>
+    <a href="../en/image-converter.html">English</a>
+  </header>
+  <main>
+    <p>اختر صورة والصيغة المطلوبة، ثم حمّل النتيجة. كل شيء يتم في متصفحك.</p>
+    <input type="file" id="file" accept="image/*">
+    <p><label>الصيغة<br>
+      <select id="fmt">
+        <option value="image/jpeg">JPG</option>
+        <option value="image/png">PNG</option>
+        <option value="image/webp">WEBP</option>
+      </select>
+    </label></p>
+    <p>الجودة (JPG وWEBP): <span id="qv">90</span>%</p>
+    <input type="range" id="quality" min="10" max="100" value="90">
+    <p id="info"></p>
+    <img id="preview" alt="">
+    <p><a id="download" download="converted" hidden>تحميل الصورة</a></p>
+    <p><a href="index.html">← الرئيسية</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/imgconv.js"></script>
+</body>
+</html>

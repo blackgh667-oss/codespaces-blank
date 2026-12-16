@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>محوّل التاريخ الهجري والميلادي مجانا</title>
+  <meta name="description" content="حوّل التاريخ من الميلادي إلى الهجري ومن الهجري إلى الميلادي بسرعة. أداة مجانية وبدون تسجيل.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>محوّل التاريخ</h1>
+    <a href="../en/date-converter.html">English</a>
+  </header>
+  <main>
+    <h2>من ميلادي إلى هجري</h2>
+    <p><input type="date" id="g-date"></p>
+    <p><button id="g-go">حوّل</button></p>
+    <p id="g-out" style="font-size:1.2rem"></p>
+
+    <h2>من هجري إلى ميلادي</h2>
+    <p>
+      <input type="number" id="h-year" placeholder="السنة" style="width:110px">
+      <input type="number" id="h-month" placeholder="الشهر" style="width:110px">
+      <input type="number" id="h-day" placeholder="اليوم" style="width:110px">
+    </p>
+    <p><button id="h-go">حوّل</button></p>
+    <p id="h-out" style="font-size:1.2rem"></p>
+
+    <p><a href="index.html">← الرئيسية</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/dates.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Text Tools: Case Converter and Arabic Diacritics Remover</title>
+  <meta name="description" content="Free text tools: convert text to uppercase, lowercase or title case, remove extra spaces and remove Arabic diacritics.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Text Tools</h1>
+    <a href="../ar/text-tools.html">العربية</a>
+  </header>
+  <main>
+    <p>Paste your text and press the action you need. The result appears in the same box.</p>
+    <textarea id="text" rows="10" style="width:100%"></textarea>
+    <p style="display:flex;flex-wrap:wrap;gap:8px">
+      <button data-op="upper">UPPERCASE</button>
+      <button data-op="lower">lowercase</button>
+      <button data-op="title">Title Case</button>
+      <button data-op="spaces">Remove extra spaces</button>
+      <button data-op="tashkeel">Remove Arabic diacritics</button>
+      <button id="copy">Copy</button>
+    </p>
+    <p><a href="index.html">← Home</a></p>
+  </main>
+  <script src="../js/main.js"></script>
+  <script src="../js/texttools.js"></script>
+</body>
+</html>
